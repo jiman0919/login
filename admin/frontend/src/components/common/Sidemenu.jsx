@@ -70,7 +70,7 @@ const Sidemenu = ({ isExpanded, onToggle }) => {
 
           {/* 아래 그룹 */}
           <li>
-            <NavLink to="/" className={({isActive}) => isActive ? styles.active : ''}>
+            <NavLink to="/analysis" className={({isActive}) => isActive ? styles.active : ''}>
               <span className={styles.text}>사용자 질의 데이터 분석</span>
             </NavLink>
           </li>

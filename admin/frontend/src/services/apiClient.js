@@ -7,10 +7,12 @@ import axios from 'axios';
 const BASE_URL = 'http://localhost:8000/api'; // 예시 URL
 
 const apiClient = axios.create({
-  baseURL: BASE_URL,
-  headers: {
-    'Content-Type': 'application/json',
-  },
+  baseURL: BASE_URL,
+  headers: {
+    'Content-Type': 'application/json',
+  },
+  // 💡 [수정됨] 이 한 줄을 추가하여 모든 요청에 쿠키를 포함시킵니다.
+  withCredentials: true,
 });
 
 // 향후 여기에 JWT 토큰을 헤더에 자동으로 추가하는 등의

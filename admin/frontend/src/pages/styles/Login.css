@@ -1,0 +1,72 @@
+/* src/pages/Login.css (고유 클래스 적용 완료) */
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    max-width: 300px;
+    margin: 120px auto;
+    background-color: #ffffff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.login-title {
+    margin-bottom: 30px; 
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.login-input {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    margin-bottom: 15px; 
+}
+
+.login-submit-button { /* 💡 클래스 이름 변경 */
+    padding: 12px;
+    background-color: #007aff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+.login-submit-button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+.login-submit-button:hover:not([disabled]) {
+    background-color: #0056b3;
+}
+
+.login-error-message { /* 💡 클래스 이름 변경 */
+    color: #dc3545; 
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    text-align: center;
+}
+
+.login-password-wrapper { /* 💡 클래스 이름 변경 */
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.login-password-wrapper .login-input {
+    width: 100%;
+    padding-right: 40px; 
+    margin-bottom: 0;
+}
